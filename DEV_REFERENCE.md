@@ -1,0 +1,18 @@
+** Directory Structure **
+
+Top Level files
+Top-level files are used to configure your application, manage dependencies, run proxy, integrate monitoring tools, and define environment variables.
+
+next.config.js Configuration file for Next.js
+package.json Project dependencies and scripts
+instrumentation.ts OpenTelemetry and Instrumentation file
+proxy.ts Next.js request proxy
+.env Environment variables (should not be tracked by version control)
+.env.local Local environment variables (should not be tracked by version control)
+.env.production Production environment variables (should not be tracked by version control)
+.env.development Development environment variables (should not be tracked by version control)
+eslint.config.mjs Configuration file for ESLint
+.gitignore Git files and folders to ignore
+next-env.d.ts TypeScript declaration file for Next.js (should not be tracked by version control)
+tsconfig.json Configuration file for TypeScript
+jsconfig.json Configuration file for JavaScript
